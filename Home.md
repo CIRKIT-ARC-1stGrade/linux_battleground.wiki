@@ -47,11 +47,11 @@
   セキュアブートが有効になっていると署名なしのドライバをロードしてくれないらしい。
   以下にセキュアブート無効化の手順を示す。
 
-  次のコマンドを実行
-  1. ```bash
-    sudo apt install mokutil
-    sudo mokutil --disable-validation
-    ```
+  1. 次のコマンドを実行 
+     ```bash
+     sudo apt install mokutil
+     sudo mokutil --disable-validation
+     ```
   2. (パスワードを聞かれるので入力)
   3. PCを再起動
   4. (青い背景の画面が出てくる)
