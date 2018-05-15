@@ -39,13 +39,13 @@
 
 ## カーネルモジュールが入らない
 * 症状
-  `insmod`の際に`Required key not available`というエラーが吐かれる。
-  具体例は[fourth_robot_pkg/Issue#24](https://github.com/CIR-KIT/fourth_robot_pkg/issues/24)を参照。
+  `insmod`の際に`Required key not available`というエラーが吐かれる。  
+  具体例は[fourth_robot_pkg/Issue#24](https://github.com/CIR-KIT/fourth_robot_pkg/issues/24)を参照。  
 
 * 対処
-  Ubuntu 14.04 (4.4.0-124-generic)の環境だと、セキュアブートを無効にすることで解決出来た。
-  セキュアブートが有効になっていると署名なしのドライバをロードしてくれないらしい。
-  以下にセキュアブート無効化の手順を示す。
+  Ubuntu 14.04 (4.4.0-124-generic)の環境だと、セキュアブートを無効にすることで解決出来た。  
+  セキュアブートが有効になっていると署名なしのドライバをロードしてくれないらしい。  
+  以下にセキュアブート無効化の手順を示す。  
 
   1. 次のコマンドを実行 
      ```bash
